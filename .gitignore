@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Solutions | Waste Management & Training</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .nav-link.active {
+            color: #10B981; /* A nice green color */
+            font-weight: 600;
+        }
+        .page {
+            display: none;
+        }
+        .page.active {
+            display: block;
+        }
+        /* Custom animation for fade-in */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="nav-trigger text-2xl font-bold text-gray-800 flex items-center">
+                <i class="fas fa-recycle text-green-600 mr-2"></i>
+                Eco-Solutions
+            </a>
+            <div class="hidden md:flex items-center">
+                <div class="space-x-8">
+                    <a href="#home" class="nav-link nav-trigger active" data-key="navHome">Home</a>
+                    <a href="#solutions" class="nav-link nav-trigger" data-key="navSolutions">Solutions</a>
+                    <a href="#training" class="nav-link nav-trigger" data-key="navTraining">Training</a>
+                    <a href="#classification" class="nav-link nav-trigger" data-key="navClassification">Classification</a>
+                    <a href="#about" class="nav-link nav-trigger" data-key="navAbout">About Us</a>
+                    <a href="#contact" class="nav-link nav-trigger" data-key="navContact">Contact</a>
+                </div>
+                <div class="flex items-center space-x-3 border-l ml-6 pl-6">
+                    <button class="lang-switch font-semibold text-green-600 px-2 py-1 rounded" data-lang="en">EN</button>
+                    <button class="lang-switch font-medium text-gray-500 hover:text-green-600 px-2 py-1 rounded" data-lang="hi">HI</button>
+                    <button class="lang-switch font-medium text-gray-500 hover:text-green-600 px-2 py-1 rounded" data-lang="gu">GU</button>
+                </div>
+            </div>
+             <button id="mobile-menu-button" class="md:hidden">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+         <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 pt-2 pb-4">
+            <a href="#home" class="block py-2 nav-link nav-trigger active" data-key="navHomeMobile">Home</a>
+            <a href="#solutions" class="block py-2 nav-link nav-trigger" data-key="navSolutionsMobile">Solutions</a>
+            <a href="#training" class="block py-2 nav-link nav-trigger" data-key="navTrainingMobile">Training</a>
+            <a href="#classification" class="block py-2 nav-link nav-trigger" data-key="navClassificationMobile">Classification</a>
+            <a href="#about" class="block py-2 nav-link nav-trigger" data-key="navAboutMobile">About Us</a>
+            <a href="#contact" class="block py-2 nav-link nav-trigger" data-key="navContactMobile">Contact</a>
+             <div class="border-t mt-4 pt-4 flex justify-center space-x-4">
+                <button class="lang-switch font-semibold text-green-600 px-3 py-1 rounded-md" data-lang="en">English</button>
+                <button class="lang-switch font-medium text-gray-500 hover:text-green-600 px-3 py-1 rounded-md" data-lang="hi">हिंदी</button>
+                <button class="lang-switch font-medium text-gray-500 hover:text-green-600 px-3 py-1 rounded-md" data-lang="gu">ગુજરાતી</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page active fade-in">
+            <div class="bg-green-600 text-white">
+                <div class="container mx-auto px-6 py-20 md:py-32 text-center">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-4" data-key="heroTitle">Innovative Waste Management Solutions</h1>
+                    <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto" data-key="heroSubtitle">Creating a sustainable future through responsible waste management, comprehensive training, and circular economy principles.</p>
+                    <a href="#solutions" class="nav-trigger bg-white text-green-600 font-bold py-3 px-8 rounded-full hover:bg-gray-200 transition duration-300" data-key="heroButton">Explore Our Solutions</a>
+                </div>
+            </div>
+            <div class="container mx-auto px-6 py-16">
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <i class="fas fa-leaf text-4xl text-green-500 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2" data-key="feature1Title">Sustainability First</h3>
+                        <p data-key="feature1Text">Our methods prioritize environmental health, aiming to reduce landfill waste and promote recycling across communities.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <i class="fas fa-users-cog text-4xl text-green-500 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2" data-key="feature2Title">Expert Training</h3>
+                        <p data-key="feature2Text">We empower individuals and organizations with the knowledge to implement effective and compliant waste management practices.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <i class="fas fa-chart-line text-4xl text-green-500 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2" data-key="feature3Title">Measurable Impact</h3>
+                        <p data-key="feature3Text">We provide data-driven insights to help our clients track their progress and achieve their sustainability goals efficiently.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solutions Page -->
+        <section id="solutions" class="page fade-in">
+            <div class="container mx-auto px-6 py-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold" data-key="solutionsTitle">Real-World Waste Solutions</h2>
+                    <p class="text-gray-600 mt-2" data-key="solutionsSubtitle">Tailored strategies for diverse needs.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Solution Card 1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/34D399/FFFFFF?text=Residential+Programs" alt="Residential Waste Management" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2" data-key="solution1Title">Residential Waste Programs</h3>
+                            <p class="text-gray-700" data-key="solution1Text">Implementing community-wide recycling, composting, and curbside collection programs to reduce household waste and promote sustainable living.</p>
+                        </div>
+                    </div>
+                    <!-- Solution Card 2 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/3B82F6/FFFFFF?text=Commercial+Solutions" alt="Commercial Waste Management" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2" data-key="solution2Title">Commercial & Corporate</h3>
+                            <p class="text-gray-700" data-key="solution2Text">Custom waste audits and management plans for businesses to minimize operational waste, reduce costs, and enhance corporate social responsibility.</p>
+                        </div>
+                    </div>
+                    <!-- Solution Card 3 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/8B5CF6/FFFFFF?text=Industrial+Waste" alt="Industrial Waste Management" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2" data-key="solution3Title">Industrial Waste Handling</h3>
+                            <p class="text-gray-700" data-key="solution3Text">Specialized solutions for handling, treating, and disposing of industrial and hazardous waste in compliance with all regulations.</p>
+                        </div>
+                    </div>
+                    <!-- Solution Card 4 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/F59E0B/FFFFFF?text=E-Waste+Recycling" alt="E-Waste Recycling" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2" data-key="solution4Title">E-Waste Recycling</h3>
+                            <p class="text-gray-700" data-key="solution4Text">Secure and environmentally sound recycling of electronic waste, recovering valuable materials and preventing toxic substances from harming the environment.</p>
+                        </div>
+                    </div>
+                    <!-- Solution Card 5 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/10B981/FFFFFF?text=Organic+Composting" alt="Organic Waste Composting" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2" data-key="solution5Title">Organic Waste Composting</h3>
+                            <p class="text-gray-700" data-key="solution5Text">Large-scale composting facilities that convert food scraps and yard trimmings into nutrient-rich soil for agriculture and landscaping.</p>
+                        </div>
+                    </div>
+                    <!-- Solution Card 6 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/6366F1/FFFFFF?text=Public+Events" alt="Public Event Waste Management" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2" data-key="solution6Title">Zero-Waste Event Services</h3>
+                            <p class="text-gray-700" data-key="solution6Text">Comprehensive waste management for festivals, concerts, and public gatherings, including on-site sorting stations and post-event cleanup.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Training Page -->
+        <section id="training" class="page fade-in">
+            <div class="container mx-auto px-6 py-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold" data-key="trainingTitle">Waste Management Training</h2>
+                    <p class="text-gray-600 mt-2" data-key="trainingSubtitle">Empowering teams with practical skills and knowledge.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Training Module 1 -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-green-500">
+                        <h3 class="text-xl font-bold mb-2" data-key="module1Title">Module 1: Waste Segregation & Source Reduction</h3>
+                        <p class="text-sm text-gray-500 mb-3"><span class="font-semibold" data-key="moduleAudience">Audience:</span> <span data-key="module1Audience">All Employees, Facility Managers</span></p>
+                        <p class="text-sm text-gray-500 mb-4"><span class="font-semibold" data-key="moduleDuration">Duration:</span> <span data-key="module1Duration">1 Day Workshop</span></p>
+                        <p class="text-gray-700 mb-4" data-key="module1Text">A foundational course on identifying waste types, proper segregation techniques (dry, wet, hazardous), and strategies to reduce waste at its source.</p>
+                    </div>
+                    <!-- Training Module 2 -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-blue-500">
+                        <h3 class="text-xl font-bold mb-2" data-key="module2Title">Module 2: Advanced Recycling Processes</h3>
+                        <p class="text-sm text-gray-500 mb-3"><span class="font-semibold" data-key="moduleAudience">Audience:</span> <span data-key="module2Audience">Municipal Workers, Environmental Officers</span></p>
+                        <p class="text-sm text-gray-500 mb-4"><span class="font-semibold" data-key="moduleDuration">Duration:</span> <span data-key="module2Duration">3 Days Intensive</span></p>
+                        <p class="text-gray-700 mb-4" data-key="module2Text">An in-depth look into the technology and logistics of modern recycling facilities, from material recovery to processing and market integration.</p>
+                    </div>
+                    <!-- Training Module 3 -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-yellow-500">
+                        <h3 class="text-xl font-bold mb-2" data-key="module3Title">Module 3: Composting & Organic Waste Management</h3>
+                        <p class="text-sm text-gray-500 mb-3"><span class="font-semibold" data-key="moduleAudience">Audience:</span> <span data-key="module3Audience">Agricultural Sector, Hospitality, Community Leaders</span></p>
+                        <p class="text-sm text-gray-500 mb-4"><span class="font-semibold" data-key="moduleDuration">Duration:</span> <span data-key="module3Duration">2 Days Practical Training</span></p>
+                        <p class="text-gray-700 mb-4" data-key="module3Text">Learn the science and art of composting. This course covers everything from small-scale community composting to large-scale industrial operations.</p>
+                    </div>
+                    <!-- Training Module 4 -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-red-500">
+                        <h3 class="text-xl font-bold mb-2" data-key="module4Title">Module 4: Hazardous Waste Handling & Safety</h3>
+                        <p class="text-sm text-gray-500 mb-3"><span class="font-semibold" data-key="moduleAudience">Audience:</span> <span data-key="module4Audience">Industrial Workers, Lab Technicians, Healthcare Staff</span></p>
+                        <p class="text-sm text-gray-500 mb-4"><span class="font-semibold" data-key="moduleDuration">Duration:</span> <span data-key="module4Duration">2 Days Certification Course</span></p>
+                        <p class="text-gray-700 mb-4" data-key="module4Text">A critical safety course focused on the identification, handling, storage, and disposal of hazardous materials according to national and international standards.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Waste Classification & Action Plan Page -->
+        <section id="classification" class="page fade-in">
+            <div class="container mx-auto px-6 py-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold" data-key="planTitle">Waste Management Classification & Action Plan</h2>
+                    <p class="text-gray-600 mt-2" data-key="planSubtitle">A proposed framework for a nationwide citizen-led waste revolution.</p>
+                </div>
+                <div class="space-y-8 max-w-5xl mx-auto">
+                    <!-- Point 1: Mandatory Training -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-indigo-500">
+                        <h3 class="text-xl font-bold mb-3 flex items-center" data-key="plan1Title"><i class="fas fa-user-graduate mr-3 text-indigo-500"></i>1. Mandatory Training for Every Citizen</h3>
+                        <p class="text-gray-700 mb-4" data-key="plan1Text">Similar to mandatory military service in some nations, India should implement compulsory Waste Management training for every citizen. This ensures source segregation becomes a universal practice, significantly reducing the burden on landfills and processing facilities.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i><div data-key="plan1li1"><span class="font-semibold">Physical Training:</span> Comprehensive education on waste types, source segregation, home composting, and creative reuse of materials like plastics.</div></li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i><div data-key="plan1li2"><span class="font-semibold">Distribution of Bins:</span> Every household receives a standardized set of three dustbins for dry, wet, and domestic hazardous waste.</div></li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i><div data-key="plan1li3"><span class="font-semibold">Compost Kits:</span> Supply of a professionally designed and tested compost-making kit to every household to encourage organic waste processing at home.</div></li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i><div data-key="plan1li4"><span class="font-semibold">App-Based Monitoring:</span> A mobile application to track training completion, bin distribution, and composting progress.</div></li>
+                        </ul>
+                    </div>
+                    <!-- Point 2 & 4 Grouped -->
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="bg-white p-6 rounded-lg shadow-lg">
+                             <h3 class="text-xl font-bold mb-3 flex items-center" data-key="plan2Title"><i class="fas fa-hard-hat mr-3 text-gray-600"></i>2. Phase-wise Worker Training</h3>
+                            <p class="text-gray-700" data-key="plan2Text">A structured, phased training program for all sanitation and waste collection workers to ensure they are equipped with the latest knowledge and safety protocols.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-lg">
+                            <h3 class="text-xl font-bold mb-3 flex items-center" data-key="plan4Title"><i class="fas fa-award mr-3 text-yellow-500"></i>4. Incentive-Base
